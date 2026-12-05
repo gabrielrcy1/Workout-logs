@@ -1,0 +1,7 @@
+Workout Type: Other
+Start Time: Dec 4, 2026 at 11:22 PM
+Active Calories: kcal
+Minimum Heart Rate: BPM
+Peak Heart Rate: BPM
+
+Time,Heart Rate:  (BPM)
