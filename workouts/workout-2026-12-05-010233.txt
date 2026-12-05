@@ -1,0 +1,14 @@
+Workout Type: Other
+Start Time: 
+Active Calories: 0kcal
+Minimum Heart Rate: 80BPM
+Peak Heart Rate: 168.366859436035BPM
+
+Time,Heart Rate:  (Dec 5, 2026 at 12:04 AM,80
+Dec 5, 2026 at 12:08 AM,168.3668594360352
+Dec 5, 2026 at 12:11 AM,88
+Dec 5, 2026 at 12:19 AM,104
+Dec 5, 2026 at 12:23 AM,104
+Dec 5, 2026 at 12:30 AM,97
+Dec 5, 2026 at 12:39 AM,91
+Dec 5, 2026 at 12:41 AM,87BPM)
