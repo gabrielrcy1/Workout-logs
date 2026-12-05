@@ -1,0 +1,7 @@
+Workout Type: Other
+Start Time: 0.0277777777777778
+Active Calories: kcal
+Minimum Heart Rate: BPM
+Peak Heart Rate: BPM
+
+Time,Heart Rate:  (BPM)
