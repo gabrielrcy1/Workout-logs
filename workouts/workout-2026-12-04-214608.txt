@@ -1,0 +1,9 @@
+Workout Type: 105 count/min
+Start Time: Dec 4, 2026 at 9:46 PM
+End Time: Dec 4, 2026 at 9:46 PM
+Duration: 0
+Active Calories: 105kcal
+Minimum Heart Rate: 105BPM
+Peak Heart Rate: 105BPM
+
+Time,Heart Rate:  (Dec 4, 2026 at 9:46 PM,105BPM)
