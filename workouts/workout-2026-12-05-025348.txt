@@ -1,0 +1,12 @@
+Workout Type: Traditional Strength Training
+Workout Start:  Dec 5, 2026 at 2:50 AM
+Duration (min): 3
+Active Calories (kcal): 0
+Average Heart Rate (BPM): 86.3333333333333
+Minimum Heart Rate (BPM): 85
+Peak Heart Rate (BPM): 89
+
+Time, Heart Rate (BPM) - newest first:
+2026-12-05 02:47, 85
+2026-12-05 02:46, 89
+2026-12-05 02:41, 85
